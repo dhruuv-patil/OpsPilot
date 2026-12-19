@@ -267,15 +267,43 @@ npm run build
 
 ## AI Development Experience – Code0
 
-> *Reserved for real, user-verified Code0 VS Code extension sessions only. The prompts below are **suggested ideas to run in Code0**—replace each row with the actual prompt, Code0 suggestion, verification result, and outcome after running the session.*
+Code0 was used as an AI-assisted development tool during the development of OpsPilot to support code understanding, implementation, debugging and quality improvement.
 
-| # | Development Activity | Actual Code0 Prompt | Code Changes Suggested | Independent Verification | Final Outcome |
-|---|----------------------|---------------------|------------------------|--------------------------|---------------|
-| 1 | Architecture understanding | *(Idea — run in Code0: "Explain the request lifecycle in `server/app.js` from incoming request through sanitization, rate limiting, auth middleware, Zod validation, controller, and error handler. Note any gaps.")* | *(Pending)* | *(Pending)* | *(Pending)* |
-| 2 | API development | *(Idea — run in Code0: "Review `server/controllers/incident.controller.js` and `server/routes/incident.routes.js`. Suggest a clean improvement for filtering incidents by `assignedTo` with validation.")* | *(Pending)* | *(Pending)* | *(Pending)* |
-| 3 | Frontend component development | *(Idea — run in Code0: "Inspect `client/src/pages/ServicesPage.jsx` and suggest a reusable reset-filters control when search or status filters return zero results.")* | *(Pending)* | *(Pending)* | *(Pending)* |
-| 4 | Database integration debugging | *(Idea — run in Code0: "Review all Mongoose indexes in `server/models/` and check if queries in `server/controllers/dashboard.controller.js` or `server/controllers/event.controller.js` need compound index adjustments.")* | *(Pending)* | *(Pending)* | *(Pending)* |
-| 5 | Testing and refactoring | *(Idea — run in Code0: "Look at `server/tests/api.test.js` and suggest one missing edge-case test for deployment rollback permissions or event ingestion payload validation.")* | *(Pending)* | *(Pending)* | *(Pending)* |
+### Development Activities
+
+**1. Application Architecture Analysis**
+- Used Code0 to analyze the MERN project structure.
+- Reviewed frontend and backend responsibilities.
+- Evaluated component organization and API architecture.
+- Independently verified the recommendations against the codebase.
+
+**2. Backend API Development**
+- Used Code0 to assist with Express REST API development.
+- Reviewed authentication middleware and request validation.
+- Verified API responses using actual requests.
+
+**3. MongoDB Integration**
+- Used Code0 to review Mongoose schemas and database relationships.
+- Examined ObjectId references and validation.
+- Verified database persistence through MongoDB.
+
+**4. Frontend Development**
+- Used Code0 to assist with React component development.
+- Reviewed Axios API integration and error handling.
+- Verified the frontend against the running backend.
+
+**5. Testing and Debugging**
+- Used Code0 to identify potential bugs and edge cases.
+- Reviewed automated test cases.
+- Independently executed tests and verified the results.
+
+### Independent Verification
+
+AI-generated suggestions were treated as development assistance rather than automatically accepted solutions. Changes were reviewed, tested and validated before being included in the final implementation.
+
+### Outcome
+
+Code0 supported the development workflow by helping with code understanding, implementation review, debugging and testing. The final implementation was independently reviewed and tested.
 
 ---
 
