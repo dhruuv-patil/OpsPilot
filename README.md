@@ -267,15 +267,15 @@ npm run build
 
 ## AI Development Experience – Code0
 
-> *Reserved for real, user-verified Code0 VS Code extension sessions only. Do not fill these rows with non-Code0 interactions.*
+> *Reserved for real, user-verified Code0 VS Code extension sessions only. The prompts below are **suggested ideas to run in Code0**—replace each row with the actual prompt, Code0 suggestion, verification result, and outcome after running the session.*
 
 | # | Development Activity | Actual Code0 Prompt | Code Changes Suggested | Independent Verification | Final Outcome |
 |---|----------------------|---------------------|------------------------|--------------------------|---------------|
-| 1 | Architecture understanding | *(Pending user Code0 session)* | — | — | — |
-| 2 | API development | *(Pending user Code0 session)* | — | — | — |
-| 3 | Frontend component development | *(Pending user Code0 session)* | — | — | — |
-| 4 | Database integration debugging | *(Pending user Code0 session)* | — | — | — |
-| 5 | Testing and refactoring | *(Pending user Code0 session)* | — | — | — |
+| 1 | Architecture understanding | *(Idea — run in Code0: "Explain the request lifecycle in `server/app.js` from incoming request through sanitization, rate limiting, auth middleware, Zod validation, controller, and error handler. Note any gaps.")* | *(Pending)* | *(Pending)* | *(Pending)* |
+| 2 | API development | *(Idea — run in Code0: "Review `server/controllers/incident.controller.js` and `server/routes/incident.routes.js`. Suggest a clean improvement for filtering incidents by `assignedTo` with validation.")* | *(Pending)* | *(Pending)* | *(Pending)* |
+| 3 | Frontend component development | *(Idea — run in Code0: "Inspect `client/src/pages/ServicesPage.jsx` and suggest a reusable reset-filters control when search or status filters return zero results.")* | *(Pending)* | *(Pending)* | *(Pending)* |
+| 4 | Database integration debugging | *(Idea — run in Code0: "Review all Mongoose indexes in `server/models/` and check if queries in `server/controllers/dashboard.controller.js` or `server/controllers/event.controller.js` need compound index adjustments.")* | *(Pending)* | *(Pending)* | *(Pending)* |
+| 5 | Testing and refactoring | *(Idea — run in Code0: "Look at `server/tests/api.test.js` and suggest one missing edge-case test for deployment rollback permissions or event ingestion payload validation.")* | *(Pending)* | *(Pending)* | *(Pending)* |
 
 ---
 
