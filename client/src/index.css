@@ -1,0 +1,117 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    --bg-canvas: #000000;
+    --bg-sidebar: #050505;
+    --bg-surface: #0a0a0a;
+    --bg-elevated: #141414;
+    --border-subtle: rgba(255, 255, 255, 0.08);
+    --border-strong: rgba(255, 255, 255, 0.16);
+    --text-primary: #ffffff;
+    --text-secondary: #a3a3a3;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+
+  * {
+    border-color: var(--border-subtle);
+  }
+
+  :focus-visible {
+    outline: 2px solid rgba(255, 255, 255, 0.5);
+    outline-offset: 2px;
+  }
+
+  ::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #000000;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.14);
+    border-radius: 9999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.28);
+  }
+}
+
+@layer components {
+  .ops-card {
+    @apply rounded-xl border border-line-subtle bg-surface;
+  }
+
+  .ops-card-elevated {
+    @apply rounded-xl border border-line-subtle bg-elevated;
+  }
+
+  .ops-input {
+    @apply w-full rounded-lg border border-line-subtle bg-[#070707] px-3.5 py-2 text-sm text-ink-primary placeholder:text-ink-muted transition-colors focus:border-white/30 focus:outline-none focus:ring-0 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  select.ops-input,
+  select {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23737373' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 0.65rem center;
+    padding-right: 2.1rem;
+  }
+
+  .ops-label {
+    @apply mb-1.5 block text-xs font-medium text-ink-secondary;
+  }
+
+  .ops-eyebrow {
+    @apply text-[10px] font-medium uppercase tracking-[0.12em] text-ink-muted;
+  }
+
+  .ops-table-th {
+    @apply whitespace-nowrap px-4 py-3 text-left text-[10px] font-medium uppercase tracking-[0.08em] text-ink-muted;
+  }
+
+  .ops-table-td {
+    @apply px-4 py-3.5 text-sm text-ink-primary;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.ops-grid-bg {
+  background-image: linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+@keyframes modalIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-modal-in {
+  animation: modalIn 150ms ease-out;
+}
